@@ -1,0 +1,4 @@
+[Operadores]
+joao=ATIVO
+Silvana=ATIVO
+Eunice=ATIVO
